@@ -11,7 +11,7 @@ This project implements the core logic of a music app in Java using encapsulatio
 javac -d out src/*.java
 java -cp out Main
 java -cp out LabTests
-Main output screenshot: "C:\Users\user\Pictures\Screenshots\Снимок экрана 2026-12-23 180958.png"
+Main output screenshot: Снимок экрана 2026-12-23 180958.png
 LabTests output screenshot: "C:\Users\user\Pictures\Screenshots\Снимок экрана 2026-12-23 181039.png"
 
 3. Design Questions & Bug Fix
